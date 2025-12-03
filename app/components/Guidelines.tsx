@@ -183,7 +183,7 @@ const Guidelines = () => {
       <div className="bg-white rounded-2xl p-5 grid grid-cols-1 sm:grid-cols-2 gap-6 flex-1 mt-4">
 
         <div className="border-l-4 border-orange-100 pl-4">
-          <h3 className="font-semibold mb-2">Nursery – PP2</h3>
+          <h3 className="font-semibold mb-2">Nursery – PPp2</h3>
           <Item icon="/guidelines/orange_shirt.png" text="Orange T-Shirt" /> 
           <Item icon="/guidelines/orange_short.png" text="Orange Shorts" />
         </div>
